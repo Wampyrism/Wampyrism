@@ -1,65 +1,30 @@
-<!-- TCOAAL-style text box -->
-<div align="center">
+<!-- Dialogue panels are self-contained. Keep their filenames next to this README. -->
+<p align="center">
+  <img src="./textbox.svg" width="800" alt="Wampyrism — &quot;Hello?&quot;"/>
+</p>
 
-<img src="https://raw.githubusercontent.com/Wampyrism/Wampyrism/main/textbox.svg" width="600"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Wampyrism&amp;label=Times+given+attention&amp;color=b388ff&amp;style=for-the-badge&amp;base=0&amp;labelColor=000000" alt="Times given attention — profile views"/>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/Wampyrism/GPT-Funnies" title="Open the project"><img src="./projects.svg" width="800" alt="Projects — &quot;Python AI tool&quot;"/></a><br/>
+  <img src="./languages.svg" width="800" alt="Languages — &quot;Python, Java, JS, HTML&quot;"/><br/>
+  <img src="./certs.svg" width="800" alt="Certs — &quot;IBM Cybersec Analyst&quot;"/>
+</p>
 
-<div align="center">
+<details>
+  <summary>GitHub activity</summary>
+  <p align="center">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Wampyrism&amp;bg_color=0d0d0d&amp;color=b388ff&amp;line=7c4dff&amp;point=b388ff&amp;area_color=0d0d0d&amp;area=true&amp;hide_border=true" width="800" alt="Wampyrism’s contributions over the last 31 days"/>
+  </p>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=Wampyrism&amp;show_icons=true&amp;theme=dark&amp;bg_color=0d0d0d&amp;title_color=b388ff&amp;text_color=b388ff&amp;icon_color=b388ff&amp;border_color=1e1e1e&amp;hide_border=false" width="440" alt="Wampyrism’s GitHub statistics"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wampyrism&amp;layout=compact&amp;theme=dark&amp;bg_color=0d0d0d&amp;title_color=b388ff&amp;text_color=b388ff&amp;border_color=1e1e1e&amp;hide_border=false" width="320" alt="Languages in public repositories"/>
+  </p>
+</details>
 
-<!-- Profile view counter -->
-<img src="https://komarev.com/ghpvc/?username=Wampyrism&label=Times+given+attention&color=b388ff&style=for-the-badge&base=0&labelColor=000000" alt="Profile views"/>
-
-</div>
-
-<div align="center">
-
-<!-- Activity graph - purple theme -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wampyrism&bg_color=0d0d0d&color=b388ff&line=7c4dff&point=b388ff&area_color=0d0d0d&area=true&hide_border=true" width="95%"/>
-
-</div>
-
----
-
-<div align="center">
-
-<!-- Stats in purple theme -->
-<img src="https://github-readme-stats.vercel.app/api?username=Wampyrism&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=b388ff&text_color=b388ff&icon_color=b388ff&border_color=1e1e1e&hide_border=false" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wampyrism&layout=compact&theme=dark&bg_color=0d0d0d&title_color=b388ff&text_color=b388ff&border_color=1e1e1e&hide_border=false" height="165"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Wampyrism/Wampyrism/main/certs.svg" width="600"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Wampyrism/Wampyrism/main/languages.svg" width="600"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Wampyrism/Wampyrism/main/projects.svg" width="600"/>
-
-</div>
-
----
-
-<div align="center">
-
-<!-- Animated wave footer -->
-<img src="https://raw.githubusercontent.com/Wampyrism/Wampyrism/main/wave-footer.svg" width="100%"/>
-
-<sub>hiii</sub>
-
-</div>
+<p align="center">
+  <img src="./wave-footer.svg" width="100%" alt=""/><br/>
+  <sub>hiii</sub>
+</p>
